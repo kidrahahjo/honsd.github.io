@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid meet">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- ============================================================
+         SAKSHI  (left, profile facing right, slightly shorter)
+    ============================================================ -->
+    <g id="sakshi" stroke="#E1BC69" stroke-width="2.2">
+      <!-- Head in profile (facing right, toward Hardik) -->
+      <ellipse cx="315" cy="215" rx="27" ry="35"/>
+      <!-- Low bun / hair gathered at back -->
+      <ellipse cx="286" cy="228" rx="10" ry="14"/>
+      <!-- Dupatta over crown -->
+      <path d="M 293 184 Q 305 160 335 165 Q 348 175 342 200"/>
+      <!-- Dupatta trailing down her back -->
+      <path d="M 282 220 Q 258 260 240 350 Q 220 470 222 610 Q 226 680 236 700"/>
+      <!-- Neck (angled forward toward Hardik) -->
+      <path d="M 328 248 Q 332 264 326 278"/>
+      <path d="M 306 250 Q 306 265 310 278"/>
+      <!-- Front of torso (right side, toward Hardik) -->
+      <path d="M 326 278 Q 344 322 342 400 Q 336 442 328 470"/>
+      <!-- Back of torso (left side) -->
+      <path d="M 310 278 Q 292 322 286 380 Q 278 430 272 460"/>
+      <!-- Lehenga silhouette flaring from waist -->
+      <path d="M 328 470 Q 348 540 342 620 Q 340 692 320 702 Q 278 706 240 700 Q 224 690 228 620 Q 236 540 272 460"/>
+      <!-- Waist band -->
+      <path d="M 272 462 Q 300 474 328 470" stroke="#C9953E" stroke-width="1"/>
+      <!-- Hem trim -->
+      <path d="M 232 694 Q 285 702 342 694" stroke="#C9953E" stroke-width="1"/>
+    </g>
+
+    <!-- Sakshi's FAR arm — reaches over to far endpoint (610, 200) -->
+    <g id="sakshi-left-arm" stroke="#E1BC69" stroke-width="2.2">
+      <path d="M 310 278 Q 380 236 470 210 Q 545 198 608 200"/>
+      <path d="M 603 195 Q 610 205 618 202 Q 622 197 617 192" stroke-width="1.9"/>
+    </g>
+
+    <!-- Sakshi's NEAR arm — reaches to near endpoint (500, 200) -->
+    <g id="sakshi-right-arm" stroke="#E1BC69" stroke-width="2.2">
+      <path d="M 326 282 Q 390 252 440 222 Q 475 208 498 200"/>
+      <path d="M 493 195 Q 500 206 508 203 Q 512 198 507 192" stroke-width="1.9"/>
+    </g>
+
+    <!-- ============================================================
+         HARDIK  (right, profile facing left, slightly taller, head bowed)
+    ============================================================ -->
+    <g id="hardik" stroke="#E1BC69" stroke-width="2.2">
+      <!-- Head profile, tilted forward toward Sakshi -->
+      <g transform="rotate(-10 555 195)">
+        <ellipse cx="555" cy="195" rx="28" ry="36"/>
+        <!-- Safa / turban wrapping crown -->
+        <path d="M 527 182 Q 528 150 555 143 Q 588 146 590 178 Q 590 184 586 189 Q 555 170 527 182 Z"/>
+        <!-- Kalgi accent -->
+        <path d="M 562 145 L 564 130 M 562 145 L 558 132 M 562 145 L 569 132" stroke="#C9953E" stroke-width="1"/>
+      </g>
+      <!-- Neck angled slightly forward -->
+      <path d="M 540 232 Q 535 250 532 268"/>
+      <path d="M 572 232 Q 572 250 572 268"/>
+      <!-- Front (left) of torso, facing Sakshi -->
+      <path d="M 532 268 Q 512 320 508 400 Q 505 480 508 560 Q 512 660 522 702"/>
+      <!-- Back (right) of torso -->
+      <path d="M 572 268 Q 596 320 602 400 Q 606 480 604 560 Q 600 660 592 702"/>
+      <!-- Near-side arm hanging relaxed -->
+      <path d="M 532 268 Q 520 380 522 500 Q 524 580 528 640"/>
+      <!-- Far-side arm hint -->
+      <path d="M 572 268 Q 588 380 588 500 Q 588 580 585 640"/>
+      <!-- Sherwani placket -->
+      <path d="M 552 268 Q 552 460 552 702" stroke="#C9953E" stroke-width="1"/>
+      <!-- Waist sash -->
+      <path d="M 512 460 Q 555 470 600 460" stroke="#C9953E" stroke-width="1"/>
+      <!-- Hem trim -->
+      <path d="M 520 696 Q 555 702 594 696" stroke="#C9953E" stroke-width="1"/>
+    </g>
+
+    <!-- ============================================================
+         VARMALA  (single open U hanging in front of Hardik)
+    ============================================================ -->
+    <g id="varmala">
+      <path id="varmala-cord"
+            d="M 500 200 C 495 300 510 400 555 415 C 605 400 620 300 610 200"
+            stroke="#C9953E" stroke-width="1.2" opacity="0.7" fill="none"/>
+
+      <g id="varmala-flowers">
+        <!-- Near endpoint (front temple side) -->
+        <g transform="translate(500 200)"><circle r="7" fill="#E1BC69" opacity="0.92"/><circle r="7" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="2" fill="#4B0C1E"/></g>
+        <g transform="translate(499 237)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(500 274) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" fill="#E1BC69" opacity="0.9"/><rect x="-5.5" y="-5.5" width="11" height="11" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(503 308)"><circle r="6.4" fill="#E1BC69" opacity="0.92"/><circle r="6.4" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.7" fill="#4B0C1E"/></g>
+        <g transform="translate(509 339)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(517 367)"><circle r="6.5" fill="#E1BC69" opacity="0.92"/><circle r="6.5" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.8" fill="#4B0C1E"/></g>
+        <g transform="translate(527 389)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(539 406)"><circle r="6.2" fill="#E1BC69" opacity="0.92"/><circle r="6.2" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <!-- Bottom of U (upper chest of Hardik) -->
+        <g transform="translate(555 415) rotate(45)"><rect x="-6.5" y="-6.5" width="13" height="13" fill="#E1BC69" opacity="0.9"/><rect x="-6.5" y="-6.5" width="13" height="13" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.8" fill="#4B0C1E"/></g>
+        <g transform="translate(572 406)"><circle r="6.2" fill="#E1BC69" opacity="0.92"/><circle r="6.2" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(586 389)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(597 367)"><circle r="6.5" fill="#E1BC69" opacity="0.92"/><circle r="6.5" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.7" fill="#4B0C1E"/></g>
+        <g transform="translate(605 339) rotate(45)"><rect x="-5.5" y="-5.5" width="11" height="11" fill="#E1BC69" opacity="0.9"/><rect x="-5.5" y="-5.5" width="11" height="11" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.5" fill="#4B0C1E"/></g>
+        <g transform="translate(609 308)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <g transform="translate(613 274)"><circle r="6.3" fill="#E1BC69" opacity="0.92"/><circle r="6.3" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.7" fill="#4B0C1E"/></g>
+        <g transform="translate(612 237)"><circle r="6" fill="#E1BC69" opacity="0.92"/><circle r="6" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="1.6" fill="#4B0C1E"/></g>
+        <!-- Far endpoint (back temple side) -->
+        <g transform="translate(610 200)"><circle r="7" fill="#E1BC69" opacity="0.92"/><circle r="7" fill="none" stroke="#C9953E" stroke-width="0.8"/><circle r="2" fill="#4B0C1E"/></g>
+      </g>
+    </g>
+
+  </g>
+</svg>
